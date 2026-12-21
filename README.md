@@ -24,7 +24,7 @@ All processing is on the phone: Apple speech recognition gives each word's timin
 
 ## Before the first Codemagic build
 1. In App Store Connect create the app with bundle ID **com.stevenwilliams.podium**.
-2. Name it **Mainstage: Speech Coach**, then put its Apple ID in `codemagic.yaml` (`APP_STORE_APPLE_ID`).
+2. App name **Mainstage: Speech Coach**, Apple ID 6850140977 (already set in `codemagic.yaml`).
 3. Push to GitHub, add the repo in Codemagic and run **Mainstage iOS → TestFlight**.
 
 Note: Capacitor 9 needs Node 24 (set in `codemagic.yaml`).

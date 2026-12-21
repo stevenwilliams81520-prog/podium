@@ -12,8 +12,7 @@ workflows:
       node: 24
       xcode: latest
       vars:
-        # Replace with Mainstage's Apple ID from App Store Connect (App Information page)
-        APP_STORE_APPLE_ID: "0000000000"
+        APP_STORE_APPLE_ID: "6850140977"
     scripts:
       - name: Install dependencies
         script: npm ci
