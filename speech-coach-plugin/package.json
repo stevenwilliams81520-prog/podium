@@ -1,7 +1,7 @@
 {
   "name": "speech-coach",
   "version": "1.0.0",
-  "description": "Podium native speech recording + on-device recognition with word timings",
+  "description": "Mainstage native speech recording + on-device recognition with word timings",
   "main": "index.js",
   "license": "MIT",
   "author": "Steven Williams",

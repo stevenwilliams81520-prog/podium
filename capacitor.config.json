@@ -1,6 +1,6 @@
 {
   "appId": "com.stevenwilliams.podium",
-  "appName": "Podium",
+  "appName": "Mainstage",
   "webDir": "www",
   "ios": {
     "contentInset": "never",

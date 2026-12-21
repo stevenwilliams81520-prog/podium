@@ -1,8 +1,8 @@
 {
-  "name": "podium",
+  "name": "mainstage",
   "version": "1.0.0",
   "private": true,
-  "description": "Podium – public speaking coach",
+  "description": "Mainstage – public speaking coach",
   "scripts": {
     "sync": "npx cap sync ios",
     "test": "node tests/analysis.test.mjs"

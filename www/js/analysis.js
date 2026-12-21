@@ -1,4 +1,4 @@
-// Podium speech analysis engine.
+// Mainstage speech analysis engine.
 // Pure functions: works in the app (WKWebView) and in Node for tests.
 //
 // analyze({ script, segments, samples, sampleRate, duration }) -> report

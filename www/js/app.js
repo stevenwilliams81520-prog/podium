@@ -99,7 +99,7 @@ function viewLibrary() {
   const last = state.history[0]?.report.overall;
   const best = total ? Math.max(...state.history.map((h) => h.report.overall)) : null;
   return `<div class="screen">
-    <div class="top"><div class="brand"><div class="brand-mark">${I.mic}</div><h1>Podium</h1></div></div>
+    <div class="top"><div class="brand"><div class="brand-mark">${I.mic}</div><h1>Mainstage</h1></div></div>
     <p class="sub">Read a speech aloud and get scored on expression, pace, flow and more.</p>
     <div class="stats">
       <div class="stat"><b>${total}</b><span>Sessions</span></div>
@@ -361,8 +361,8 @@ async function practise(id) {
   const speech = getSpeech(id);
   if (!speech) return;
   const perm = await ensurePermissions().catch(() => ({}));
-  if (!perm.microphone) return toast('Podium needs the microphone. Turn it on in Settings › Podium.', 5000);
-  if (!perm.speech) return toast('Podium needs Speech Recognition. Turn it on in Settings › Podium.', 5000);
+  if (!perm.microphone) return toast('Mainstage needs the microphone. Turn it on in Settings › Mainstage.', 5000);
+  if (!perm.speech) return toast('Mainstage needs Speech Recognition. Turn it on in Settings › Mainstage.', 5000);
 
   const tokens = tokenizeScript(speech.text);
   const norms = tokens.map((t) => t.norm);

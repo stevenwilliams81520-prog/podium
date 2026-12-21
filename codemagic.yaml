@@ -1,6 +1,6 @@
 workflows:
   ios-testflight:
-    name: Podium iOS → TestFlight
+    name: Mainstage iOS → TestFlight
     max_build_duration: 60
     instance_type: mac_mini_m2
     integrations:
@@ -12,7 +12,7 @@ workflows:
       node: 24
       xcode: latest
       vars:
-        # Replace with Podium's Apple ID from App Store Connect (App Information page)
+        # Replace with Mainstage's Apple ID from App Store Connect (App Information page)
         APP_STORE_APPLE_ID: "0000000000"
     scripts:
       - name: Install dependencies

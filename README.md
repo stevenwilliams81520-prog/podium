@@ -1,4 +1,4 @@
-# Podium – public speaking coach (iPhone)
+# Mainstage – public speaking coach (iPhone)
 
 Read a speech aloud (built-in library or your own) on a teleprompter that follows your voice, then get scored on:
 
@@ -24,8 +24,8 @@ All processing is on the phone: Apple speech recognition gives each word's timin
 
 ## Before the first Codemagic build
 1. In App Store Connect create the app with bundle ID **com.stevenwilliams.podium**.
-2. Put its Apple ID in `codemagic.yaml` (`APP_STORE_APPLE_ID`).
-3. Push to GitHub, add the repo in Codemagic and run **Podium iOS → TestFlight**.
+2. Name it **Mainstage: Speech Coach**, then put its Apple ID in `codemagic.yaml` (`APP_STORE_APPLE_ID`).
+3. Push to GitHub, add the repo in Codemagic and run **Mainstage iOS → TestFlight**.
 
 Note: Capacitor 9 needs Node 24 (set in `codemagic.yaml`).
 

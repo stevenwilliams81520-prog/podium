@@ -1,4 +1,4 @@
-// Built-in practice speeches. All original to Podium except the Gettysburg Address (public domain, 1863).
+// Built-in practice speeches. All original to Mainstage except the Gettysburg Address (public domain, 1863).
 export const LIBRARY = [
   {
     id: 'lib-warmup',

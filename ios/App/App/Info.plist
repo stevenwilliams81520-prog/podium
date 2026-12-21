@@ -3,15 +3,15 @@
 <plist version="1.0">
 <dict>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Podium records your voice while you read a speech so it can score your delivery.</string>
+	<string>Mainstage records your voice while you read a speech so it can score your delivery.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>Podium uses speech recognition to follow your place in the script and check which words you read.</string>
+	<string>Mainstage uses speech recognition to follow your place in the script and check which words you read.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-        <string>Podium</string>
+        <string>Mainstage</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
