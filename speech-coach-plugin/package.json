@@ -1,0 +1,11 @@
+{
+  "name": "speech-coach",
+  "version": "1.0.0",
+  "description": "Podium native speech recording + on-device recognition with word timings",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "Steven Williams",
+  "files": ["ios/Sources", "Package.swift", "SpeechCoach.podspec", "index.js"],
+  "capacitor": { "ios": { "src": "ios" } },
+  "peerDependencies": { "@capacitor/core": ">=9.0.0" }
+}

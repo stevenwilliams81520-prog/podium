@@ -1,0 +1,20 @@
+{
+  "name": "podium",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Podium – public speaking coach",
+  "scripts": {
+    "sync": "npx cap sync ios",
+    "test": "node tests/analysis.test.mjs"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/ios": "^9.0.2",
+    "@capacitor/preferences": "^9.0.0",
+    "speech-coach": "file:./speech-coach-plugin"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0"
+  },
+  "type": "module"
+}

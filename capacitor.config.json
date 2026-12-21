@@ -1,0 +1,9 @@
+{
+  "appId": "com.stevenwilliams.podium",
+  "appName": "Podium",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0d1220"
+  }
+}
