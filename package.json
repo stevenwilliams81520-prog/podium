@@ -2,10 +2,11 @@
   "name": "mainstage",
   "version": "1.0.0",
   "private": true,
-  "description": "Mainstage – public speaking coach",
+  "description": "Mainstage \u2013 public speaking coach",
   "scripts": {
-    "sync": "npx cap sync ios",
-    "test": "node tests/analysis.test.mjs"
+    "sync": "npm run vendor && npx cap sync ios",
+    "test": "node tests/analysis.test.mjs",
+    "vendor": "cp node_modules/@capacitor/core/dist/capacitor.js www/js/vendor/capacitor.js"
   },
   "dependencies": {
     "@capacitor/core": "^9.2.0",

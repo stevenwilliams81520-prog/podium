@@ -20,6 +20,7 @@
     window.addEventListener('unhandledrejection', function (e) { showFatal(e.reason && (e.reason.stack || e.reason.message) || e.reason); });
     setTimeout(function () { var el = document.getElementById('app'); if (el && !el.innerHTML.trim()) showFatal('The app script did not load (no error reported).'); }, 4000);
   </script>
+  <script src="js/vendor/capacitor.js"></script>
   <script type="module" src="js/app.js"></script>
 </body>
 </html>
