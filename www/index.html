@@ -10,6 +10,16 @@
 </head>
 <body>
   <div id="app"></div>
+  <script>
+    // Show any start-up error on screen instead of a blank page
+    function showFatal(msg) {
+      var el = document.getElementById('app');
+      if (el && !el.dataset.ok) el.innerHTML = '<div style="padding:60px 20px;color:#ff9b9b;font:14px -apple-system;white-space:pre-wrap">Mainstage couldn\'t start:\n\n' + String(msg).replace(/</g, '&lt;') + '</div>';
+    }
+    window.addEventListener('error', function (e) { showFatal((e.message || e) + (e.filename ? '\n' + e.filename + ':' + e.lineno : '')); });
+    window.addEventListener('unhandledrejection', function (e) { showFatal(e.reason && (e.reason.stack || e.reason.message) || e.reason); });
+    setTimeout(function () { var el = document.getElementById('app'); if (el && !el.innerHTML.trim()) showFatal('The app script did not load (no error reported).'); }, 4000);
+  </script>
   <script type="module" src="js/app.js"></script>
 </body>
 </html>

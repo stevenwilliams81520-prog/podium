@@ -331,7 +331,7 @@ async function attachPlayback() {
 function render() {
   const views = { library: viewLibrary, mine: viewMine, history: viewHistory, detail: viewDetail, edit: viewEdit, result: viewResult };
   const html = views[state.view]?.();
-  if (typeof html === 'string') app.innerHTML = html;
+  if (typeof html === 'string') { app.innerHTML = html; app.dataset.ok = '1'; }
   if (state.view === 'edit') bindEditor();
   if (state.view === 'result') attachPlayback();
 }
@@ -544,6 +544,7 @@ app.addEventListener('input', (ev) => {
 
 // ---------- start ----------
 (async function init() {
+  render(); // draw straight away, then fill in saved data
   state.mine = await load('mine', []);
   state.history = await load('history', []);
   Object.assign(state.settings, await load('settings', {}));
